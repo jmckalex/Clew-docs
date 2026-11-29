@@ -10,7 +10,7 @@ names.
 ## 0. Resume here
 
 - **0.12.1 RELEASE PASS (the owner's "Go … B", via Clew-boss,
-  2026-10-22), HELD on `release-0.12.1` `ff119c2`** (worktree
+  2026-10-22), HELD on `release-0.12.1` `d57d84a`** (worktree
   `../Clew-docs-0.12.1`): `0a0c2e2` merges main (stamp-only conflicts in
   37 pages, restamped); `94a4baf` brings What's new up to date (every
   manual commit since `8473369`: books, title pages, Clew's LaTeX style,
@@ -159,7 +159,7 @@ names.
   Appearance row after Live preview, What's new New. `dbc20f2` (a
   callout's box ends at its last `>` line) not written: the manual does
   not describe callout edges in live edit. No screenshot change.
-  `ff119c2` (tip): Joined quotes (jmarkdown `8ce758d`, Clew-app `594d4b8`
+  `ff119c2`: Joined quotes (jmarkdown `8ce758d`, Clew-app `594d4b8`
   + `a2a0e7b`, the owner's "middle way" 2026-11-28): dialect #quotes (the
   Blockquotes bullet: a quote ends at its first line without `>`; one
   touching a paragraph belongs to it; `Joined quotes: false`; the CLI
@@ -170,7 +170,19 @@ names.
   line is reading mode's only (an HTML export uses the user's template).
   No screenshot change (no example-vault quote touches a paragraph).
   crossref-preview.png shows a frame (Figure 1 at its foot): review it at
-  the release pass, no retake now. Still to
+  the release pass, no retake now.
+  `d57d84a` (tip): Autocorrect and Ctrl-L (Clew-app `ad09075`, `8b3cd84`,
+  `477a306`, relayed by Clew-app on Clew-boss's instruction 2026-11-29):
+  editing #spelling loses "nothing is corrected as you type"; a new
+  #autocorrect paragraph (Correct spelling automatically, off by default;
+  at the space or Enter after a word; a near miss only; what it leaves
+  alone, file names, paths and web addresses among them; ⌘Z and
+  Backspace put-backs; needs Check spelling); #recenter in Working with
+  long notes (⌃L, Mac only, no key on Windows and Linux); an Appearance
+  row; hotkey rows in editing, settings-and-hotkeys and live-edit; the
+  notation paragraph's one exception; What's new New. The iPad's
+  keyboard autocorrect is not written: it waits for Clew-iOS. No
+  screenshot change. Still to
   come: dev.18 (`cfdf3ef`, no visible change), Version bump, date line, downloads: at release.
 
 - **HELD, drafted 2026-10-22 on Clew-boss's notice (Clew-iOS 875e177,
