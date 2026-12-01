@@ -10,7 +10,7 @@ names.
 ## 0. Resume here
 
 - **0.12.1 RELEASE PASS (the owner's "Go … B", via Clew-boss,
-  2026-10-22), HELD on `release-0.12.1` `593664c`** (worktree
+  2026-10-22), HELD on `release-0.12.1` `1a3a647`** (worktree
   `../Clew-docs-0.12.1`): `0a0c2e2` merges main (stamp-only conflicts in
   37 pages, restamped); `94a4baf` brings What's new up to date (every
   manual commit since `8473369`: books, title pages, Clew's LaTeX style,
@@ -186,7 +186,7 @@ names.
   cell). `6dfd397`: editing's Reference row names the command as
   the app does, "Center the cursor's line in the pane" (Clew-boss's nit);
   live-edit's What column keeps the description "Centre".
-  `593664c` (tip): Settings as a sidebar of pages (Clew-app `56b13f5`,
+  `593664c`: Settings as a sidebar of pages (Clew-app `56b13f5`,
   guide `cb4b74d`, relayed by Clew-app on Clew-boss's instruction
   2026-11-29): settings-and-hotkeys #pages and #search, the chapter
   regrouped by page (h3 per page, h4 per heading as the app's crumb
@@ -197,6 +197,10 @@ names.
   Settings looks waits for Clew-iOS. Release pass: retake
   settings-hotkeys.png and plugins-settings.png (both show the old single
   page; plugins' alt text says "scrolled to the This vault section").
+  `1a3a647` (tip): What's new's "The demo vault keeps up" said an upgrade
+  never changes a note already there; src/main/demo-sync.js updates every
+  note the user never changed (Getting started was right). Clew-boss's
+  correction, 2026-12-01.
   Still to
   come: dev.18 (`cfdf3ef`, no visible change), Version bump, date line, downloads: at release.
 
