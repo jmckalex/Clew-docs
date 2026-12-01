@@ -10,7 +10,7 @@ names.
 ## 0. Resume here
 
 - **0.12.1 RELEASE PASS (the owner's "Go … B", via Clew-boss,
-  2026-10-22), HELD on `release-0.12.1` `1a3a647`** (worktree
+  2026-10-22), HELD on `release-0.12.1` `f3dbd16`** (worktree
   `../Clew-docs-0.12.1`): `0a0c2e2` merges main (stamp-only conflicts in
   37 pages, restamped); `94a4baf` brings What's new up to date (every
   manual commit since `8473369`: books, title pages, Clew's LaTeX style,
@@ -197,10 +197,11 @@ names.
   Settings looks waits for Clew-iOS. Release pass: retake
   settings-hotkeys.png and plugins-settings.png (both show the old single
   page; plugins' alt text says "scrolled to the This vault section").
-  `1a3a647` (tip): What's new's "The demo vault keeps up" said an upgrade
+  `1a3a647`: What's new's "The demo vault keeps up" said an upgrade
   never changes a note already there; src/main/demo-sync.js updates every
   note the user never changed (Getting started was right). Clew-boss's
-  correction, 2026-12-01.
+  correction, 2026-12-01. `f3dbd16` (tip): "every note and app you never
+  changed" (an app's unchanged files are refreshed too; Clew-boss's nit).
   Still to
   come: dev.18 (`cfdf3ef`, no visible change), Version bump, date line, downloads: at release.
 
