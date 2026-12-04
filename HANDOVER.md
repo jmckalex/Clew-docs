@@ -10,7 +10,7 @@ names.
 ## 0. Resume here
 
 - **0.12.1 RELEASE PASS (the owner's "Go … B", via Clew-boss,
-  2026-10-22), HELD on `release-0.12.1` `f3dbd16`** (worktree
+  2026-10-22), HELD on `release-0.12.1` `d9013b0`** (worktree
   `../Clew-docs-0.12.1`): `0a0c2e2` merges main (stamp-only conflicts in
   37 pages, restamped); `94a4baf` brings What's new up to date (every
   manual commit since `8473369`: books, title pages, Clew's LaTeX style,
@@ -137,13 +137,10 @@ names.
   right-click menu; 500 KB; no autocorrect), "Check spelling" and
   "Spelling languages" rows after Auto-fill, the owner's privacy line
   (Windows and Linux fetch dictionaries from Google's servers), What's
-  new New. Accepted by Clew-boss; no iPad line. OPEN, the owner's call:
-  index.html:701 and introduction.html:66 say Clew "talks to no server it
-  was not explicitly pointed at" — untrue on Windows and Linux once the
-  dictionaries are fetched. Options (a) qualify both (Clew-boss
-  recommends), (b) the introduction only, (c) change the app. Change
-  nothing until Clew-boss relays the owner's answer verbatim; it matters
-  at the 0.12.1 release (the live site is right for 0.12.0).
+  new New. Accepted by Clew-boss; no iPad line. "Talks to no server it
+  was not explicitly pointed at" (index.html, introduction.html): DONE
+  in `d9013b0`, see below. The live site keeps 0.12.0's line, which is
+  right for 0.12.0.
   `55f1ce3`: `{{name}}` in live edit shows the header's value
   (Clew-app `6af8a0d`, the owner's ask 2026-11-28): live-edit
   #inline-text (the value in the note's font, "empty" faint, an unset
@@ -200,10 +197,49 @@ names.
   `1a3a647`: What's new's "The demo vault keeps up" said an upgrade
   never changes a note already there; src/main/demo-sync.js updates every
   note the user never changed (Getting started was right). Clew-boss's
-  correction, 2026-12-01. `f3dbd16` (tip): "every note and app you never
+  correction, 2026-12-01. `f3dbd16`: "every note and app you never
   changed" (an app's unchanged files are refreshed too; Clew-boss's nit).
+  dev.30's features, from Clew-app origin/main `b2d0ffa`; no briefs were
+  sent, all VERIFIED by Clew-boss 2026-12-04:
+  - `bb52083`: folder icons by name (03a08c5), in vaults-and-files
+    #explorer and What's new Better.
+  - `8061328`: spell checking and autocorrect leave a widget alone
+    (533386f), "once its closing ] is typed".
+  - `e958273`: What's new Fixed.
+    - A proof's ∎ is on its own last line whatever the proof ends in
+      (39d49bd). A note's HTML export still drops it after a list, code or
+      a display; that sentence goes stale when jmarkdown `2f10f54` is
+      vendored (held for the owner). Clew-boss will say when, and the HTML
+      export gets re-measured then.
+    - A widget in prose is shown as written (17af136; the bug was in
+      0.12.0, measured by Clew-boss).
+  - `d9013b0` (tip): the owner's "Name both" (2026-12-01, via
+    Clew-boss). The landing and the introduction name the daily update
+    check (clew-app.com, which Settings turns off) and the Windows/Linux
+    Google dictionaries; "Nothing you type is sent". What's new's Spell
+    checking item says the dictionaries download.
+
+  Waiting for Clew-iOS's sync, which is still at Clew-app 6341c9e:
+  - the iPad Settings items (a)–(d), af9f319..b2d0ffa;
+  - vaults-and-files' "On iPad … the explorer looks the same". Qualify it
+    if the sync misses the release.
+
   Still to
   come: dev.18 (`cfdf3ef`, no visible change), Version bump, date line, downloads: at release.
+
+- **Guide ownership (the owner, 2026-12-01).** Clew-docs owns the prose
+  of Clew-app's `demo-vault/Guide/*.md`.
+  - Where: the clone `~/Source/Clew/Clew-guide`, a full clone, not a
+    worktree. Its untracked pre-push hook allows only
+    `refs/heads/docs/guide-*`.
+  - How a change goes: one squashed commit per change, pushed on
+    Clew-boss's word. Clew-app fast-forwards it onto main and runs
+    `npm run gen-demo-history`. Delete the branch once Clew-boss says it
+    has landed.
+  - Done: Guide/Widgets.md, `9744480`, landed on Clew-app main by
+    `1eb84ca`, branch deleted.
+  - Never land during a dev-build freeze. One is on for dev.30 (b2d0ffa)
+    as of 2026-12-04; Clew-app will say when it lifts.
 
 - **HELD, drafted 2026-10-22 on Clew-boss's notice (Clew-iOS 875e177,
   pushed, bound for TestFlight):** `held-ipadpdf` `a4e2d67` (worktree
